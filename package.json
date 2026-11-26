@@ -1,0 +1,29 @@
+{
+  "name": "csp-lint-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI & module to audit Content-Security-Policy (CSP) headers for XSS bypasses like unsafe-inline, unsafe-eval, wildcards, and missing object-src/base-uri.",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "csp-lint": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "csp",
+    "content-security-policy",
+    "security",
+    "xss",
+    "headers",
+    "http",
+    "cli",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "homepage": "https://global-utils.com/en/csp-generator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JangYS0/csp-lint-cli.git"
+  }
+}
